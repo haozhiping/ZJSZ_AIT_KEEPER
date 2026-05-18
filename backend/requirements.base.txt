@@ -1,0 +1,15 @@
+# --- AI & Large Libraries (Stable/Large) ---
+# 核心依赖（云端 API 模式下必须保留的包，用于 OCR 与图片处理）
+onnxruntime-gpu>=1.17.0
+numpy>=1.26.0,<2.0.0
+opencv-python-headless==4.10.0.84
+pillow>=10.2.0
+setuptools==69.5.1
+
+
+# --- 本地模型依赖 (按需开启) ---
+# 当前 .env 默认使用 DashScope 云端模型，为了极大减小 Docker 镜像体积，默认注释以下包。
+# 如果需要将 EMBEDDING_SOURCE 或 RERANKER_SERVICE 切换为 local（本地跑 BGE 模型），请取消下面三行的注释并重新构建镜像：
+# torch
+# transformers
+# FlagEmbedding

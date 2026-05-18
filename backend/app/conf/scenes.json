@@ -1,0 +1,70 @@
+[
+  {
+    "id": "general",
+    "name": "通用助手",
+    "icon": "🌍",
+    "description": "全能 AI 专家，擅长写作、代码、创意与文档总结",
+    "config": {
+      "is_ecommerce_logic": false,
+      "enable_rag": true,
+      "default_prompt": "general_chat_general",
+      "import_config": {
+        "chunk_size": 1500,
+        "chunk_overlap": 150,
+        "metadata_extraction_prompt": "general_topic_recognition",
+        "metadata_system_prompt": "general_recognition_system"
+      }
+    }
+  },
+  {
+    "id": "ecommerce",
+    "name": "电商客服",
+    "icon": "🛒",
+    "description": "金牌店长助理，专业导购与售后专家",
+    "config": {
+      "is_ecommerce_logic": true,
+      "enable_rag": true,
+      "default_prompt": "general_chat_ecommerce",
+      "import_config": {
+        "chunk_size": 800,
+        "chunk_overlap": 80,
+        "metadata_extraction_prompt": "item_name_recognition",
+        "metadata_system_prompt": "product_recognition_system"
+      }
+    }
+  },
+  {
+    "id": "code",
+    "name": "代码专家",
+    "icon": "💻",
+    "description": "资深全栈工程师，负责代码审查、逻辑优化与架构设计",
+    "config": {
+      "is_ecommerce_logic": false,
+      "enable_rag": true,
+      "default_prompt": "general_chat_code",
+      "import_config": {
+        "chunk_size": 2000,
+        "chunk_overlap": 200,
+        "metadata_extraction_prompt": "project_recognition",
+        "metadata_system_prompt": "code_extraction_system"
+      }
+    }
+  },
+  {
+    "id": "sales",
+    "name": "销售助手",
+    "icon": "💼",
+    "description": "金牌销售顾问，擅长话术优化与客户维护",
+    "config": {
+      "is_ecommerce_logic": false,
+      "enable_rag": true,
+      "default_prompt": "general_chat_sales",
+      "import_config": {
+        "chunk_size": 1200,
+        "chunk_overlap": 100,
+        "metadata_extraction_prompt": "topic_recognition",
+        "metadata_system_prompt": "sales_extraction_system"
+      }
+    }
+  }
+]

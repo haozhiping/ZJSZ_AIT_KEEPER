@@ -1,0 +1,33 @@
+# --- 忽略 Python 缓存 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# --- 忽略环境与工具 ---
+.env
+.venv
+venv/
+env/
+.git/
+.vscode/
+.idea/
+
+# --- 忽略项目文档 ---
+project_docs/
+course/
+README.md
+
+# --- 忽略临时数据与输出 ---
+*.log
+data/
+uploads/
+output/
+infra/
+tests/
+
+# --- 忽略前端源码 ---
+frontend/
+node_modules/
