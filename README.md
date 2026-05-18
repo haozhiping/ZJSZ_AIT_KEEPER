@@ -88,6 +88,11 @@
 
 ---
 
+## 🛠️ Docker 日常运维命令全集
+
+为了保持 README 的简洁度，我们将开发与运维中常用的 Docker 命令（构建、启动、清理、磁盘瘦身等）整理在下方代码块中，您可以按需复制在 Windows PowerShell 环境中执行：
+
+```powershell
 # ====================================================
 # Docker 日常命令全集（构建/启动/清理/磁盘瘦身）
 # 按需复制对应部分执行（Windows PowerShell 环境）
@@ -111,7 +116,6 @@ docker compose up -d --build
 # 方式A：分两步
 docker compose build --no-cache backend
 docker compose up -d --no-deps backend
-
 
 # 方式B：一步到位
 docker compose up -d --build --no-cache --no-deps backend
@@ -161,7 +165,7 @@ Get-ChildItem -Path "$env:LOCALAPPDATA\Docker\wsl" -Recurse -Filter "*.vhdx" | S
 # 例如常见路径：
 #   - 新版 Docker Desktop：C:\Users\你的用户名\AppData\Local\Docker\wsl\disk\docker_data.vhdx
 #   - 旧版: C:\Users\你的用户名\AppData\Local\Docker\wsl\data\ext4.vhdx
-# 注意：以下命令需要在 diskpart 内部逐行输入，不可直接复制整段到 PowerShell
+# 注意：以下命令需要在 diskpart 内部逐行输入，不可直接复制整段 to PowerShell
 diskpart
 select vdisk file="C:\Users\PC\AppData\Local\Docker\wsl\disk\docker_data.vhdx"   # 改成你的路径
 attach vdisk readonly
@@ -177,6 +181,7 @@ dir "C:\Users\PC\AppData\Local\Docker\wsl\disk\docker_data.vhdx"
 
 # 4. 重启 Docker Desktop，启动项目
 docker compose up -d
+```
 
 
 ## 📘 技术实战手册 (同步完成)
